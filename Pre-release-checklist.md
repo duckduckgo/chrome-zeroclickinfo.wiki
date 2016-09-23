@@ -51,4 +51,6 @@ Popup:
 
 - the extension should clean up the search engine
 
+### Post review
 
+- make sure to check the response that happens after this update goes live
