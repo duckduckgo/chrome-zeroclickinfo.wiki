@@ -5,11 +5,6 @@ To make sure everything works as expected these steps are to be followed before 
 - Is there any important change that might be worth being cautious about?
 - What effects might this update have on existing users of the extension?
 
-### Update
-
-Prior to trying the new version make sure you have the old one installed (you can usually get it from the Chrome Web Store).
-
-After updating the new extension should preserve the options set before.
 
 ### Installation
 
